@@ -3,7 +3,7 @@
 // Full data
 {
 	"Id": 10562655,			// int, ID, can change
-	"Rcvr": 1,				// int, ID of what receive logged the data
+	"Rcvr": 1,				// int, ID of what receiver logged the data
 	"HasSig": true,			// bool, If the aircraft has a signal level
 	"Sig": 72,				// int, Signal level (not set if HasSig is false)
 	"Icao": "A12C5F",		// hex(6), Identifier broadcast by the aircraft
